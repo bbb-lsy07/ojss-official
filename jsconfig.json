@@ -1,7 +1,1 @@
-{
-  "compilerOptions": {
-    "paths": {
-      "@/*": ["./src/*"]
-    }
-  }
-}
+{"compilerOptions":{"paths":{"@/*":["./src/*"]}},"exclude":["node-functions","edge-functions","functions"]}

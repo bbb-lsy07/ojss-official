@@ -1,0 +1,3 @@
+module.exports=[29735,a=>{"use strict";var b=a.i(7997);function c({children:a}){return(0,b.jsxs)("html",{lang:"en",children:[(0,b.jsxs)("head",{children:[(0,b.jsx)("link",{rel:"preconnect",href:"https://fonts.googleapis.com"}),(0,b.jsx)("link",{rel:"preconnect",href:"https://fonts.gstatic.com",crossOrigin:"anonymous"}),(0,b.jsx)("link",{href:"https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap",rel:"stylesheet"})]}),(0,b.jsx)("body",{className:"antialiased",children:a})]})}a.s(["default",()=>c,"metadata",0,{title:"OJSS - Furry Random Picture Archive",description:"一页服务，安静托起一张插画。OJSS 把随机插画当作一个安静的背景语气词，而不是页面主角。"}])}];
+
+//# sourceMappingURL=src_app_layout_50409fe5.js.map
